@@ -1,0 +1,7 @@
+{
+  "name": "The Cool Hair Salon",
+  "description": "Premium hair styling, grooming, and beauty services in Andheri East, Mumbai. Professional haircuts, coloring, and spa treatments.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
